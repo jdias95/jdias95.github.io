@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Joshua Dias, Software Engineer</title>
+    <meta name="description" content="Joshua Dias is a software engineer at PreBorn!, building software for nonprofit ministry." />
+    <meta property="og:title" content="Joshua Dias, Software Engineer" />
+    <meta property="og:description" content="Software engineer at PreBorn!, building software for nonprofit ministry." />
+    <meta property="og:type" content="website" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='46' fill='%232746e0'/%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23fff' stroke-width='7'/%3E%3C/svg%3E" />
+    <style>
+      :root {
+        --page: #ffffff;
+        --ink: #0d131c;
+        --soft: #505c6b;
+        --slot: #edf0f4;
+        --accent: #2746e0;
+        --edge: #c3cad4;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --page: #0d1117;
+          --ink: #f1f4f8;
+          --soft: #a3aebc;
+          --slot: #1a212b;
+          --accent: #4a67f5;
+          --edge: #3c4756;
+        }
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        align-items: center;
+        background: var(--page);
+        color: var(--ink);
+        font: 1.125rem/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        width: 100%;
+        max-width: 80rem;
+        margin: 0 auto;
+        padding: clamp(2.5rem, 6vw, 5rem) clamp(1.5rem, 5vw, 4rem);
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: 3.5rem clamp(2.5rem, 6vw, 6rem);
+        align-items: center;
+      }
+      h1 {
+        margin: 0;
+        font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+        font-size: clamp(3.5rem, 8.5vw, 7rem);
+        font-weight: 650;
+        line-height: 0.95;
+        letter-spacing: -0.04em;
+      }
+      h1 span { display: block; }
+      .role {
+        margin: 1.75rem 0 1.5rem;
+        max-width: 26rem;
+        font-size: clamp(1.25rem, 1.8vw, 1.5rem);
+        font-weight: 600;
+        line-height: 1.35;
+        letter-spacing: -0.01em;
+        text-wrap: balance;
+      }
+      p { margin: 0 0 1rem; max-width: 31rem; color: var(--soft); }
+      p.role { color: var(--ink); }
+      nav { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2.25rem; }
+      nav a {
+        padding: 0.7rem 1.5rem;
+        border: 1.5px solid var(--edge);
+        border-radius: 999px;
+        color: var(--ink);
+        font-size: 1rem;
+        font-weight: 600;
+        line-height: 1.4;
+        text-decoration: none;
+        transition: border-color 0.15s, background-color 0.15s, color 0.15s;
+      }
+      nav a:hover { border-color: var(--ink); }
+      nav a.main { background: var(--ink); border-color: var(--ink); color: var(--page); }
+      nav a.main:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+      a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+      svg { display: block; width: 100%; height: auto; overflow: hidden; }
+      .slot { fill: var(--slot); }
+      .a { fill: var(--accent); }
+      .b { fill: var(--ink); }
+      .ring { fill: none; stroke: #fff; stroke-width: 6; }
+      @media (prefers-reduced-motion: no-preference) {
+        .disc { animation: drop 0.42s cubic-bezier(0.5, 0, 0.9, 0.6) calc(0.25s + var(--i) * 0.16s) backwards; }
+        .ring { animation: show 0.4s ease-out 2.45s backwards; }
+        @keyframes drop { from { transform: translateY(var(--from)); } }
+        @keyframes show { from { opacity: 0; } }
+      }
+      @media (max-width: 50rem) {
+        main { grid-template-columns: minmax(0, 1fr); }
+        svg { max-width: 30rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div>
+        <h1><span>Joshua</span> <span>Dias</span></h1>
+        <p class="role">Software engineer at PreBorn!, building software for nonprofit ministry</p>
+        <p>
+          I design, build and maintain the software behind a ministry&rsquo;s day-to-day work,
+          mainly in Laravel, PHP, Vue.js and SQL. I like turning what people need into tools
+          that are simple to use.
+        </p>
+        <p>
+          I got hooked on programming in college, when an assignment to build a game on my TI-84
+          calculator turned into a playable Connect Four weeks before the deadline.
+        </p>
+        <nav aria-label="Profiles">
+          <a class="main" href="https://www.linkedin.com/in/joshua-dias-383439231">LinkedIn</a>
+          <a href="https://github.com/jdias95">GitHub</a>
+        </nav>
+      </div>
+      <svg viewBox="0 0 700 600" role="img" aria-label="A finished game of Connect Four, won on a diagonal">
+          <g class="slot">
+            <circle cx="50" cy="50" r="40"/><circle cx="150" cy="50" r="40"/><circle cx="250" cy="50" r="40"/><circle cx="350" cy="50" r="40"/><circle cx="450" cy="50" r="40"/><circle cx="550" cy="50" r="40"/><circle cx="650" cy="50" r="40"/>
+            <circle cx="50" cy="150" r="40"/><circle cx="150" cy="150" r="40"/><circle cx="250" cy="150" r="40"/><circle cx="350" cy="150" r="40"/><circle cx="450" cy="150" r="40"/><circle cx="550" cy="150" r="40"/><circle cx="650" cy="150" r="40"/>
+            <circle cx="50" cy="250" r="40"/><circle cx="150" cy="250" r="40"/><circle cx="250" cy="250" r="40"/><circle cx="350" cy="250" r="40"/><circle cx="450" cy="250" r="40"/><circle cx="550" cy="250" r="40"/><circle cx="650" cy="250" r="40"/>
+            <circle cx="50" cy="350" r="40"/><circle cx="150" cy="350" r="40"/><circle cx="250" cy="350" r="40"/><circle cx="350" cy="350" r="40"/><circle cx="450" cy="350" r="40"/><circle cx="550" cy="350" r="40"/><circle cx="650" cy="350" r="40"/>
+            <circle cx="50" cy="450" r="40"/><circle cx="150" cy="450" r="40"/><circle cx="250" cy="450" r="40"/><circle cx="350" cy="450" r="40"/><circle cx="450" cy="450" r="40"/><circle cx="550" cy="450" r="40"/><circle cx="650" cy="450" r="40"/>
+            <circle cx="50" cy="550" r="40"/><circle cx="150" cy="550" r="40"/><circle cx="250" cy="550" r="40"/><circle cx="350" cy="550" r="40"/><circle cx="450" cy="550" r="40"/><circle cx="550" cy="550" r="40"/><circle cx="650" cy="550" r="40"/>
+          </g>
+          <g class="disc a" style="--i:0;--from:-600px"><circle cx="350" cy="550" r="40"/></g>
+          <g class="disc b" style="--i:1;--from:-600px"><circle cx="250" cy="550" r="40"/></g>
+          <g class="disc a" style="--i:2;--from:-500px"><circle cx="250" cy="450" r="40"/><circle class="ring" cx="250" cy="450" r="24"/></g>
+          <g class="disc b" style="--i:3;--from:-500px"><circle cx="350" cy="450" r="40"/></g>
+          <g class="disc a" style="--i:4;--from:-400px"><circle cx="350" cy="350" r="40"/><circle class="ring" cx="350" cy="350" r="24"/></g>
+          <g class="disc b" style="--i:5;--from:-600px"><circle cx="450" cy="550" r="40"/></g>
+          <g class="disc a" style="--i:6;--from:-500px"><circle cx="450" cy="450" r="40"/></g>
+          <g class="disc b" style="--i:7;--from:-400px"><circle cx="450" cy="350" r="40"/></g>
+          <g class="disc a" style="--i:8;--from:-600px"><circle cx="150" cy="550" r="40"/><circle class="ring" cx="150" cy="550" r="24"/></g>
+          <g class="disc b" style="--i:9;--from:-600px"><circle cx="550" cy="550" r="40"/></g>
+          <g class="disc a" style="--i:10;--from:-300px"><circle cx="450" cy="250" r="40"/><circle class="ring" cx="450" cy="250" r="24"/></g>
+      </svg>
+    </main>
+  </body>
+</html>
